@@ -1,4 +1,4 @@
-# Jollibee Task Management System
+# Jollibee Contact and Task Management System
 
 A comprehensive task management application built with Next.js, React, and MySQL for managing business contacts, tasks, and team collaboration.
 
@@ -26,7 +26,7 @@ A comprehensive task management application built with Next.js, React, and MySQL
 
 - Node.js (v18 or higher)
 - MySQL (v8.0 or higher)
-- npm or pnpm
+- npm
 
 ## 🚀 Installation
 
@@ -39,8 +39,6 @@ A comprehensive task management application built with Next.js, React, and MySQL
 2. **Install dependencies**
    ```bash
    npm install
-   # or
-   pnpm install
    ```
 
 3. **Environment Setup**
@@ -116,22 +114,6 @@ Built with modern UI components:
 ### Dashboard Details
 ![Dashboard Details](dashboard_page_2.png)
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## 📄 License
-
-This project is private and proprietary to Jollibee Worldwide Services.
-
-## 🆘 Support
-
-For support or questions, please contact the development team.
-
 ---
 
-**Built with ❤️ for Jollibee Worldwide Services**
+**Built with ❤️**
