@@ -1,4 +1,4 @@
-# Jollibee Contact and Task Management System
+# Contact and Task Management System
 
 A comprehensive task management application built with Next.js, React, and MySQL for managing business contacts, tasks, and team collaboration.
 
